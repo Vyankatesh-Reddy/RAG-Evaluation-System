@@ -1,0 +1,20 @@
+﻿FICTIONAL COMPANY: TECHNOVA LEARNING LAB
+
+SAMPLE EMPLOYEE LEAVE POLICY
+
+1. Employees receive 18 days of annual leave.
+2. Leave requests should be submitted at least 5 days in advance.
+3. Employees may request sick leave when unwell.
+4. Remote work is allowed with team lead approval.
+5. Emergency leave should be communicated to the team lead.
+
+SAMPLE WORKING HOURS
+
+1. Standard working hours are 10 AM to 6 PM.
+2. Lunch break is from 1 PM to 2 PM.
+3. Employees should record their attendance daily.
+
+NOTE:
+This document is entirely fictional and created for learning
+and testing a local Retrieval-Augmented Generation system.
+It does not represent any real company policy.
